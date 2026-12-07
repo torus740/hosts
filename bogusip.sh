@@ -14,3 +14,4 @@ do
     echo "Bogus IP for $name in /etc/hosts!"
   fi
 done
+echo "slicean"
